@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Государственная информационная система - Личное дело</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Times New Roman', serif;
+        }
+
+        body {
+            background: #dcdcdc;
+            color: #000;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .document {
+            background: #ffffff;
+            width: 210mm;
+            min-height: 297mm;
+            padding: 25mm;
+            box-shadow: 0 0 20px rgba(0,0,0,0.3);
+            position: relative;
+            border: 1px solid #000;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #000;
+        }
+
+        .ministry {
+            font-size: 14pt;
+            font-weight: bold;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+        }
+
+        .system-name {
+            font-size: 16pt;
+            font-weight: bold;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+
+        .document-type {
+            font-size: 12pt;
+            margin-bottom: 15px;
+        }
+
+        .document-number {
+            position: absolute;
+            top: 25mm;
+            right: 25mm;
+            font-size: 10pt;
+        }
+
+        .content {
+            margin: 30px 0;
+        }
+
+        .personal-section {
+            margin-bottom: 25px;
+        }
+
+        .section-title {
+            font-size: 12pt;
+            font-weight: bold;
+            margin-bottom: 15px;
+            text-decoration: underline;
+        }
+
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+
+        .data-table td {
+            padding: 8px 12px;
+            border: 1px solid #000;
+            vertical-align: top;
+        }
+
+        .data-label {
+            font-weight: bold;
+            width: 40%;
+            background: #f0f0f0;
+        }
+
+        .data-value {
+            width: 60%;
+        }
+
+        .download-section {
+            text-align: center;
+            margin: 40px 0;
+            padding: 20px;
+            border: 1px solid #000;
+            background: #f9f9f9;
+        }
+
+        .file-info {
+            margin-bottom: 20px;
+        }
+
+        .file-name {
+            font-size: 14pt;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .file-details {
+            font-size: 10pt;
+            color: #666;
+        }
+
+        .download-btn {
+            display: inline-block;
+            background: #000;
+            color: #fff;
+            padding: 12px 40px;
+            font-size: 12pt;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+            margin: 10px 0;
+        }
+
+        .download-btn:hover {
+            background: #333;
+        }
+
+        .stamp-area {
+            margin-top: 50px;
+            text-align: right;
+        }
+
+        .stamp {
+            display: inline-block;
+            border: 2px solid #000;
+            padding: 15px;
+            text-align: center;
+            font-size: 10pt;
+        }
+
+        .footer {
+            position: absolute;
+            bottom: 25mm;
+            left: 25mm;
+            right: 25mm;
+            font-size: 9pt;
+            color: #666;
+            text-align: center;
+            border-top: 1px solid #000;
+            padding-top: 10px;
+        }
+
+        .watermark {
+
+
+position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) rotate(-45deg);
+            font-size: 60pt;
+            color: rgba(0,0,0,0.1);
+            pointer-events: none;
+            z-index: 0;
+            font-weight: bold;
+        }
+
+        .official-notice {
+            background: #fffacd;
+            border: 1px solid #000;
+            padding: 15px;
+            margin: 20px 0;
+            font-size: 10pt;
+        }
+    </style>
+</head>
+<body>
+    <div class="document">
+        <div class="watermark">ГОСУДАРСТВЕННАЯ СИСТЕМА</div>
+        
+        <div class="document-number">Рег. № 7000427/ГИС</div>
+
+        <div class="header">
+            <div class="ministry">Министерство цифрового развития, связи и массовых коммуникаций Республики Беларусь</div>
+            <div class="system-name">ГОСУДАРСТВЕННАЯ ИНФОРМАЦИОННАЯ СИСТЕМА</div>
+            <div class="document-type">ЭЛЕКТРОННЫЙ ДОКУМЕНТ - ЛИЧНОЕ ДЕЛО</div>
+        </div>
+
+        <div class="content">
+            <div class="personal-section">
+                <div class="section-title">ПЕРСОНАЛЬНЫЕ ДАННЫЕ</div>
+                <table class="data-table">
+                    <tr>
+                        <td class="data-label">Фамилия</td>
+                        <td class="data-value">ТАРНОВ</td>
+                    </tr>
+                    <tr>
+                        <td class="data-label">Имя</td>
+                        <td class="data-value">МАКСИМ</td>
+                    </tr>
+                    <tr>
+                        <td class="data-label">Отчество</td>
+                        <td class="data-value">ДМИТРИЕВИЧ</td>
+                    </tr>
+                    <tr>
+                        <td class="data-label">Личный идентификационный номер</td>
+                        <td class="data-value">7000427</td>
+                    </tr>
+                    <tr>
+                        <td class="data-label">Дата регистрации в системе</td>
+                        <td class="data-value">15.01.2023</td>
+                    </tr>
+                    <tr>
+                        <td class="data-label">Статус документа</td>
+                        <td class="data-value">ДЕЙСТВИТЕЛЕН</td>
+                    </tr>
+                </table>
+            </div>
+
+            <div class="official-notice">
+                ВНИМАНИЕ: Настоящий документ является официальной электронной версией личного дела. 
+                Любые изменения и модификации документа преследуются по закону.
+            </div>
+
+            <div class="download-section">
+                <div class="file-info">
+                    <div class="file-name">Personal_file7000427.exe</div>
+                    <div class="file-details">
+                        Исполняемый файл для операционной системы Windows<br>
+                        Размер: 3.4 МБ | Контрольная сумма: A1B2C3D4E5F6<br>
+                        Дата формирования: 24.12.2023 14:30:45 МСК
+                    </div>
+                </div>
+
+                <a href="Personal_file7000427.exe" download="Personal_file7000427.exe" class="download-btn">
+                    СКАЧАТЬ ИСПОЛНЯЕМЫЙ ФАЙЛ
+                </a>
+
+                <div style="font-size: 9pt; margin-top: 10px; color: #666;">
+                    После скачивания запустите файл на своем компьютере
+                </div>
+            </div>
+
+            <div class="stamp-area">
+                <div class="stamp">
+                    ЭЛЕКТРОННАЯ ПОДПИСЬ<br>
+                    Действительна до: 31.12.2027<br>
+                    ГИС России
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            Официальный документ Государственной информационной системы Республики Беларусь<br>
+            Защищен электронной цифровой подписью. Не подлежит свободному распространению.
+        </div>
+    </div>
+</body>
+</html>
